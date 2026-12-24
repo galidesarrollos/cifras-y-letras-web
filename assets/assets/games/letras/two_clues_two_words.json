@@ -1,0 +1,242 @@
+[
+  {
+    "word": "SOL",
+    "clues": ["Es la estrella más cercana a la Tierra", "Nota musical que sigue a fa"]
+  },
+  {
+    "word": "COPA",
+    "clues": ["Recipiente para beber vino", "Parte superior de un árbol"]
+  },
+  {
+    "word": "GATO",
+    "clues": ["Herramienta para levantar coches", "Felino doméstico"]
+  },
+  {
+    "word": "LIMA",
+    "clues": ["Capital de Perú", "Herramienta para alisar superficies"]
+  },
+  {
+    "word": "VINO",
+    "clues": ["Bebida hecha con uva fermentada", "Pasado del verbo venir"]
+  },
+  {
+    "word": "VELA",
+    "clues": ["Cilindro de cera con mecha para dar luz", "Tela que impulsa un barco con el viento"]
+  },
+  {
+    "word": "ROSA",
+    "clues": ["Flor aromática con espinas", "Color suave entre rojo y blanco"]
+  },
+  {
+    "word": "LUNA",
+    "clues": ["Satélite natural de la Tierra", "Cristal grande de un escaparate o coche"]
+  },
+  {
+    "word": "HOJA",
+    "clues": ["Parte verde de una planta", "Lámina de papel de un cuaderno"]
+  },
+  {
+    "word": "PICO",
+    "clues": ["Parte dura de la boca de las aves", "Cima puntiaguda de una montaña"]
+  },
+  {
+    "word": "RAYO",
+    "clues": ["Descarga eléctrica durante una tormenta", "Línea de luz que sale del sol"]
+  },
+  {
+    "word": "LLAVE",
+    "clues": ["Objeto metálico para abrir cerraduras", "Herramienta para apretar tuercas"]
+  },
+  {
+    "word": "CARTA",
+    "clues": ["Mensaje escrito que se envía en un sobre", "Naipe de una baraja o menú de restaurante"]
+  },
+  {
+    "word": "BANCO",
+    "clues": ["Entidad donde se guarda dinero", "Asiento alargado en un parque"]
+  },
+  {
+    "word": "RADIO",
+    "clues": ["Medio de comunicación solo de audio", "Hueso largo del antebrazo"]
+  },
+  {
+    "word": "PALMA",
+    "clues": ["Parte interior de la mano", "Tipo de árbol tropical"]
+  },
+  {
+    "word": "CANAL",
+    "clues": ["Vía artificial de agua", "Frecuencia de televisión"]
+  },
+  {
+    "word": "CLAVE",
+    "clues": ["Signo para determinar el tono en música", "Código secreto para acceder a algo"]
+  },
+  {
+    "word": "FALDA",
+    "clues": ["Prenda de vestir femenina", "Parte baja de una montaña"]
+  },
+  {
+    "word": "PLUMA",
+    "clues": ["Cubre el cuerpo de las aves", "Instrumento clásico para escribir con tinta"]
+  },
+  {
+    "word": "SIERRA",
+    "clues": ["Herramienta para cortar madera", "Conjunto de montañas"]
+  },
+  {
+    "word": "PUENTE",
+    "clues": ["Construcción para salvar un obstáculo", "Día festivo que se une a un fin de semana"]
+  },
+  {
+    "word": "PLANTA",
+    "clues": ["Ser vivo fotosintético", "Piso de un edificio"]
+  },
+  {
+    "word": "CORONA",
+    "clues": ["Tocado de los reyes", "Moneda de algunos países nórdicos"]
+  },
+  {
+    "word": "VOLCAN",
+    "clues": ["Montaña que expulsa lava", "Dios romano del fuego"]
+  },
+  {
+    "word": "COMETA",
+    "clues": ["Juguete que vuela con el viento", "Astro con cola de gas y polvo"]
+  },
+  {
+    "word": "ACORDE",
+    "clues": ["Conjunto de tres o más notas musicales", "Que está en consonancia o armonía"]
+  },
+  {
+    "word": "FUENTE",
+    "clues": ["Estructura de la que brota agua", "Origen de una información o noticia"]
+  },
+  {
+    "word": "CADENA",
+    "clues": ["Serie de eslabones metálicos unidos", "Conjunto de emisoras o tiendas del mismo grupo"]
+  },
+  {
+    "word": "CAMARA",
+    "clues": ["Dispositivo para hacer fotografías", "Sala donde se reúne un parlamento"]
+  },
+  {
+    "word": "ESCALA",
+    "clues": ["Sucesión ordenada de notas musicales", "Parada intermedia en un viaje en avión"]
+  },
+  {
+    "word": "PORTAL",
+    "clues": ["Entrada principal de un edificio", "Página web de acceso a varios servicios"]
+  },
+  {
+    "word": "MANZANA",
+    "clues": ["Fruta del árbol del manzano", "Espacio urbano delimitado por calles"]
+  },
+  {
+    "word": "GENERAL",
+    "clues": ["Militar de alto rango", "Que es común o principal"]
+  },
+  {
+    "word": "CAPITAL",
+    "clues": ["Ciudad principal de un estado", "Cantidad de dinero o bienes"]
+  },
+  {
+    "word": "DERECHO",
+    "clues": ["Conjunto de leyes y normas", "Que está recto o en línea recta"]
+  },
+  {
+    "word": "CARRERA",
+    "clues": ["Competición de velocidad", "Estudios universitarios"]
+  },
+  {
+    "word": "BATERIA",
+    "clues": ["Instrumento de percusión", "Dispositivo que almacena energía eléctrica"]
+  },
+  {
+    "word": "CULTURA",
+    "clues": ["Conjunto de conocimientos e ideas", "Modos de vida y costumbres de un pueblo"]
+  },
+  {
+    "word": "GIGANTE",
+    "clues": ["Ser mitológico de gran tamaño", "Algo de dimensiones extraordinarias"]
+  },
+  {
+    "word": "PARTIDO",
+    "clues": ["Encuentro deportivo entre dos equipos", "Organización política con programa propio"]
+  },
+  {
+    "word": "DESTINO",
+    "clues": ["Lugar al que se dirige un viaje", "Fuerza que determina el curso de la vida"]
+  },
+  {
+    "word": "SISTEMA",
+    "clues": ["Conjunto ordenado de normas o elementos", "Grupo de órganos que cumplen una función"]
+  },
+  {
+    "word": "CORRIENTE",
+    "clues": ["Movimiento de agua o aire", "Que es común u ordinario"]
+  },
+  {
+    "word": "TEMPORAL",
+    "clues": ["Relativo al tiempo o pasajero", "Tormenta fuerte de viento y lluvia"]
+  },
+  {
+    "word": "ESTACION",
+    "clues": ["Lugar donde paran trenes o autobuses", "Cada una de las cuatro partes del año"]
+  },
+  {
+    "word": "GABINETE",
+    "clues": ["Habitación pequeña para recibir o estudiar", "Consejo de ministros de un gobierno"]
+  },
+  {
+    "word": "ORQUESTA",
+    "clues": ["Conjunto de músicos e instrumentos", "Zona del teatro antiguo frente al escenario"]
+  },
+  {
+    "word": "DIAMANTE",
+    "clues": ["Piedra preciosa de carbono puro", "Figura de rombo en los naipes"]
+  },
+  {
+    "word": "ARGUMENTO",
+    "clues": ["Trama de una obra o película", "Razonamiento para convencer"]
+  },
+  {
+    "word": "HORIZONTE",
+    "clues": ["Línea donde parecen juntarse el cielo y el mar", "Perspectiva de futuro de una persona"]
+  },
+  {
+    "word": "PENDIENTE",
+    "clues": ["Inclinación de un terreno o cuesta", "Adorno que se lleva en la oreja"]
+  },
+  {
+    "word": "ARTICULO",
+    "clues": ["Texto publicado en un periódico o revista", "Objeto o mercancía que se vende"]
+  },
+  {
+    "word": "CONCIERTO",
+    "clues": ["Actuación musical ante el público", "Acuerdo o pacto entre varias partes"]
+  },
+  {
+    "word": "OPERACION",
+    "clues": ["Cálculo matemático como suma o resta", "Intervención quirúrgica en un hospital"]
+  },
+  {
+    "word": "DISCIPLINA",
+    "clues": ["Rama del conocimiento o asignatura", "Observancia de reglas y orden"]
+  },
+  {
+    "word": "CARACTER",
+    "clues": ["Modo de ser y temperamento de una persona", "Signo de escritura o letra impresa"]
+  },
+  {
+    "word": "COMPANIA",
+    "clues": ["Empresa comercial o sociedad mercantil", "Presencia de alguien que acompaña"]
+  },
+  {
+    "word": "EQUILIBRIO",
+    "clues": ["Estado de estabilidad sin caerse", "Armonía y mesura entre fuerzas opuestas"]
+  },
+  {
+    "word": "ELEMENTO",
+    "clues": ["Sustancia química de la tabla periódica", "Pieza o parte que compone un conjunto"]
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": 1,
+    "name": "Cifra exacta",
+    "description": "**Cómo jugar:**  \nAl iniciar cada ronda recibirás seis números y un número objetivo entre 101 y 999.  \nCombina las fichas usando `+`, `-`, `×` y `÷` (cada ficha puede usarse como máximo una vez) para igualar o acercarte al objetivo antes de que se acabe el tiempo ⏱️.  \nSi no alcanzas la cifra exacta, puedes validar tu resultado más cercano en cualquier momento.",
+    "imageUrl": "assets/images/1.webp",
+    "url": "/games/exact_cipher",
+    "category": "cifras"
+  },
+  {
+    "id": 2,
+    "name": "Cifra exacta sin calculadora",
+    "description": "🧠 **Cifras y Letras: Cifras sin calculadora**  \nEsta variante del juego \"Cifra exacta\" desafía tu cálculo mental sin el uso de calculadora, potenciando la concentración y la estrategia.   \n\n💡 Perfecto para practicar cálculo mental, razonamiento lógico y precisión matemática.",
+    "imageUrl": "assets/images/2.webp",
+    "url": "/games/exact_cipher_no_calc",
+    "category": "cifras"
+  },
+  {
+    "id": 3,
+    "name": "Aleatorio",
+    "description": "🧠 **Cifras y Letras combinadas**  \nEsta variante del juego \"Cifras y Letras\" combina desafíos de cálculo mental y vocabulario, poniendo a prueba tanto tu mente matemática como tu dominio del lenguaje.\n\n",
+    "imageUrl": "assets/images/0.jpg",
+    "url": "/random_game",
+    "category": "aleatorio",
+    "isMode": true
+  },
+  {
+    "id": 4,
+    "name": "Palabra más larga",
+    "description": "📝 **Cifras y Letras: Palabra más larga**\nEn este juego, el objetivo es formar la palabra más larga posible utilizando las letras proporcionadas.\n**Cómo jugar:**\n1. Selecciona un conjunto de letras al azar.\n2. Forma la palabra más larga que puedas con esas letras.\n3. Gana puntos según la longitud de la palabra formada.\n💡 Este juego es ideal para mejorar tu vocabulario, ortografía y habilidades de formación de palabras.",
+    "imageUrl": "assets/images/4.jpeg",
+    "url": "/games/longest_word",
+    "category": "letras"
+  },
+  {
+    "id": 5,
+    "name": "Palabra escondida",
+    "description": "🔍 **Palabra escondida**\nEncuentra la palabra en el menor tiempo posible.\n\n**Cómo jugar:**\n- Tiempo máximo: 30 segundos.\n- Empiezas sin letras visibles.\n- Cada 4 segundos se revela una letra de la palabra.\n- Por cada letra revelada (si aún no has acertado) disminuye la puntuación máxima alcanzable.\n- Si se acaba el tiempo sin acertar, obtienes 0 puntos.",
+    "imageUrl": "assets/images/3.png",
+    "url": "/games/hidden_word",
+    "category": "letras"
+  },
+  {
+    "id": 6,
+    "name": "2 pistas para 2 palabras",
+    "description": "🔎 **2 pistas para 2 palabras**\nSe muestran 2 pistas y debes formar las 2 palabras usando un banco común de letras.\n\n**Cómo jugar:**\n- Se muestran dos pistas.\n- El banco contiene las letras combinadas de ambas respuestas.\n- Forma ambas palabras antes de que se acabe el tiempo para ganar puntos.",
+    "imageUrl": "assets/images/4.jpeg",
+    "url": "/games/two_clues_two_words",
+    "category": "letras"
+  },
+  {
+    "id": 7,
+    "name": "Desafío Completo",
+    "description": "🏆 **Desafío Completo**\nUn modo de juego definitivo que te lleva a través de todos los minijuegos, culminando en una ronda final de puntuación progresiva.\n\n**Cómo jugar:**\n- Supera cada juego de cifras y letras en orden.\n- Acumula puntos de cada ronda.\n- Enfréntate a una ronda final de palabras con puntuación creciente.\n- ¡Demuestra que eres el campeón definitivo de Cifras y Letras!",
+    "imageUrl": "assets/logo.png",
+    "url": "/challenge",
+    "category": "challenge",
+    "isMode": true
+  }
+]
